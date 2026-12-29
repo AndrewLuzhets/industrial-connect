@@ -41,6 +41,10 @@ a:not(.btn) { color: var(--blue); text-decoration-color: currentColor; } a:not(.
 
 .need-top p { font-weight: 400; font-size: 16.5px; }
 .need li { padding: 20px 24px 22px; } .need li b { font-family: var(--display); font-size: 25px; font-weight: 700; letter-spacing: 0; }
+@media (min-width: 601px) {
+  .need ul { grid-template-columns: repeat(3, minmax(0, 1fr)); } .need li { grid-template-columns: minmax(0, 1fr); gap: 12px; align-content: start; }
+  .need li:nth-child(n+2) { border-left: 1px solid var(--line-2); } .need li:nth-child(n+3) { border-top: 0; }
+}
 .need li span b { display: inline; font: inherit; font-weight: 700; } .need li span { font-size: 15.5px; }
 .goodtoknow h2, .license h2 { font-size: 25px; font-weight: 700; }
 #tech .head { margin-bottom: 14px; } #tech table { font-size: 15.5px; }
