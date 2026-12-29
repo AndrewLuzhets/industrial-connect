@@ -1,0 +1,55 @@
+@font-face { font-family: "Barlow"; src: url("fonts/Barlow-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Barlow"; src: url("fonts/Barlow-SemiBold.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Barlow"; src: url("fonts/Barlow-Bold.woff2") format("woff2"); font-weight: 700 800; font-display: swap; }
+@font-face { font-family: "Barlow Condensed"; src: url("fonts/BarlowCondensed-SemiBold.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Barlow Condensed"; src: url("fonts/BarlowCondensed-Bold.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+:root {
+  --scheme: light;
+  --paper: #ffffff;
+  --surface: #f0f2f4;
+  --card: #ffffff;
+  --ink: #17191d;
+  --ink-2: #3d434b;
+  --mute: #5e6670;
+  --line: #dde1e5;
+  --line-2: #c5cbd2;
+  --accent: #ffc21a;
+  --accent-hi: #ffd257;
+  --accent-text: #2c5f8a;
+  --on-accent: #17191c;
+  --blue: #2c5f8a;
+  --blue-lo: #7fb2dc;
+  --blue-soft: #dfebf5;
+  --tile: #2f2f32;
+  --bay: #1b1c1f;
+  --bay-2: #26272b;
+  --bay-ink: #ffffff;
+  --bay-mute: #b9bec6;
+  --beam: #ffc21a;
+  --beam-hi: #ffe08a;
+  --beam-lo: #b37a00;
+  --post: #59626f;
+
+  --sans: "Barlow", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --display: "Barlow Condensed", "Bahnschrift", "Arial Narrow", Arial, sans-serif;
+  --h1-size: clamp(46px, 10vw, 88px);
+  --h2-size: clamp(34px, 6vw, 50px);
+  --h-weight: 700;
+  --h-track: -.005em;
+  --align: start;
+  --section-gap: clamp(52px, 7vw, 72px);
+  --radius-s: 3px;
+  --radius: 5px;
+  --radius-m: 5px;
+  --radius-l: 6px;
+  --radius-btn: 4px;
+  --radius-embed: 5px;
+  --tile-edge: 0px;
+  --frame-shadow: none;
+  --btn-shadow: inset 0 -3px 0 #b37a00;
+  --need-edge: 3px;
+  --need-top: #ffc21a;
+  --need-top-ink: #17191c;
+  --need-top-mute: #17191c;
+  --need-shadow: none;
+}
